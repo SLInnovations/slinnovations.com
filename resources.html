@@ -151,6 +151,9 @@
     .product-soon { box-shadow: none; border: 2px dashed #d5dee3; background: transparent; }
     .product-soon:hover { transform: none; box-shadow: none; }
     .product-soon .product-cover { background: transparent; }
+    /* DRAFT SWITCH: anything with data-draft stays hidden (and out of the shop counts) until launch.
+       To launch, delete the words data-draft from its opening tag. */
+    [data-draft] { display: none !important; }
 
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
     /* Tier colours: Foundations = blue (default), Framework = coral */
@@ -346,6 +349,7 @@
             <li><button type="button" class="filter-btn" data-value="organizers" aria-pressed="false">Graphic organizers <span class="n"></span></button></li>
             <li><button type="button" class="filter-btn" data-value="games" aria-pressed="false">Games &amp; activities <span class="n"></span></button></li>
             <li><button type="button" class="filter-btn" data-value="charts" aria-pressed="false">Anchor charts <span class="n"></span></button></li>
+            <li data-draft><button type="button" class="filter-btn" data-value="routines" aria-pressed="false">Writing routines <span class="n"></span></button></li>
             <li><button type="button" class="filter-btn" data-value="free" aria-pressed="false">Free <span class="n"></span></button></li>
           </ul>
         </div>
@@ -370,7 +374,7 @@
            To change platforms, search this file for "payhip.com/buy" and swap each one.
            ADD TO CART LINKS: each "Buying more? Add to cart" link opens the Payhip product page (payhip.com/b/KEY), where buyers can build a cart. Swap these too.
            Card data attributes drive the filters:
-             data-cat  = units | bundles | assessment | organizers | games | charts | free | soon
+             data-cat  = units | bundles | assessment | organizers | games | charts | routines | free | soon
              data-tier = foundations | framework | composition | none
              data-price (number, 0 for free) · data-featured (sort order) · data-seq (unit order)
       -->
@@ -801,16 +805,172 @@
             </div>
           </article>
 
+          <!-- ================= NEW PRODUCTS (drafts) =================
+               Each card below stays hidden until you delete the words data-draft from its <article> line.
+               Before launching a card, replace every EDIT- placeholder in it (Ctrl+F "EDIT-"). -->
+
+          <!-- COMPOSITION BUNDLE (draft). Replace EDIT-PRICE, EDIT-FULL-PRICE (all 3 units bought separately) and EDIT-PAYHIP-KEY, upload tpt-composition-bundle.jpg, then delete data-draft. -->
+          <article class="product" data-cat="bundles" data-tier="composition" data-price="EDIT-PRICE" data-featured="0.5" data-seq="23" data-draft>
+              <a href="composition.html#buy" class="product-cover" aria-label="SSW Composition Bundle">
+                <span class="badge badge-yellow">New</span>
+                <img src="tpt-composition-bundle.jpg" alt="SSW Composition Bundle cover: Units 10 to 12" width="900" height="900" loading="lazy">
+              </a>
+            <div class="product-body">
+              <div class="product-kicker">Composition · Units 10 to 12</div>
+              <h3 class="product-title"><a href="composition.html#buy">SSW Composition Bundle</a></h3>
+              <p class="product-desc">All 3 Composition units. Opinion, informative, and narrative writing, each planned, drafted, revised, and edited.</p>
+              <div class="product-foot">
+                <div class="price">$EDIT-PRICE<s>$EDIT-FULL-PRICE</s><small>CAD</small></div>
+                <div class="product-actions">
+                  <a href="composition.html#buy" class="btn btn-ghost">Details</a>
+                  <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy</a>
+                </div>
+              </div>
+              <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+            </div>
+          </article>
+
+          <!-- COMPOSITION UNIT 10 (draft). Replace EDIT-PRICE and EDIT-PAYHIP-KEY, upload tpt-unit10.jpg, then delete data-draft. -->
+          <article class="product" data-cat="units" data-tier="composition" data-price="EDIT-PRICE" data-featured="12.1" data-seq="10" data-draft>
+              <a href="composition.html#unit-10" class="product-cover" aria-label="Opinion Writing">
+                <img src="tpt-unit10.jpg" alt="Structured Steps to Writing Unit 10: Opinion Writing" width="900" height="900" loading="lazy">
+              </a>
+            <div class="product-body">
+              <div class="product-kicker">Composition · Unit 10</div>
+              <h3 class="product-title"><a href="composition.html#unit-10">Opinion Writing</a></h3>
+              <p class="product-desc">Students state a position, support it with evidence, and answer a counterargument, ending with a complete multi-paragraph opinion piece.</p>
+              <div class="product-foot">
+                <div class="price">$EDIT-PRICE<small>CAD</small></div>
+                <div class="product-actions">
+                  <a href="composition.html#unit-10" class="btn btn-ghost">Details</a>
+                  <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy</a>
+                </div>
+              </div>
+              <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+            </div>
+          </article>
+
+          <!-- COMPOSITION UNIT 11 (draft). Replace EDIT-PRICE and EDIT-PAYHIP-KEY, upload tpt-unit11.jpg, then delete data-draft. -->
+          <article class="product" data-cat="units" data-tier="composition" data-price="EDIT-PRICE" data-featured="12.2" data-seq="11" data-draft>
+              <a href="composition.html#unit-11" class="product-cover" aria-label="Informative Writing">
+                <img src="tpt-unit11.jpg" alt="Structured Steps to Writing Unit 11: Informative Writing" width="900" height="900" loading="lazy">
+              </a>
+            <div class="product-body">
+              <div class="product-kicker">Composition · Unit 11</div>
+              <h3 class="product-title"><a href="composition.html#unit-11">Informative Writing</a></h3>
+              <p class="product-desc">Students organize information by category, sequence, or comparison, and learn to cite sources with signal phrases and a Works Cited page.</p>
+              <div class="product-foot">
+                <div class="price">$EDIT-PRICE<small>CAD</small></div>
+                <div class="product-actions">
+                  <a href="composition.html#unit-11" class="btn btn-ghost">Details</a>
+                  <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy</a>
+                </div>
+              </div>
+              <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+            </div>
+          </article>
+
+          <!-- COMPOSITION UNIT 12 (draft). Replace EDIT-PRICE and EDIT-PAYHIP-KEY, upload tpt-unit12.jpg, then delete data-draft. -->
+          <article class="product" data-cat="units" data-tier="composition" data-price="EDIT-PRICE" data-featured="12.3" data-seq="12" data-draft>
+              <a href="composition.html#unit-12" class="product-cover" aria-label="Narrative Writing">
+                <img src="tpt-unit12.jpg" alt="Structured Steps to Writing Unit 12: Narrative Writing" width="900" height="900" loading="lazy">
+              </a>
+            <div class="product-body">
+              <div class="product-kicker">Composition · Unit 12</div>
+              <h3 class="product-title"><a href="composition.html#unit-12">Narrative Writing</a></h3>
+              <p class="product-desc">Students plan a story with the Story Arc Planning Guide, then bring it to life with dialogue, sensory detail, and action.</p>
+              <div class="product-foot">
+                <div class="price">$EDIT-PRICE<small>CAD</small></div>
+                <div class="product-actions">
+                  <a href="composition.html#unit-12" class="btn btn-ghost">Details</a>
+                  <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy</a>
+                </div>
+              </div>
+              <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+            </div>
+          </article>
+
+          <!-- LAUNCH-DELETE START: coming-soon card for Thin Ice. At launch, delete this line, the END line, and everything between them. -->
+          <article class="product product-soon" data-cat="soon" data-tier="none" data-price="9999" data-featured="98" data-seq="98">
+            <div class="product-cover">
+              <span class="cover-soon"><span class="tag-coming">Coming soon</span><span class="t">Thin Ice</span></span>
+            </div>
+            <div class="product-body">
+              <div class="product-kicker">Games &amp; activities · Coming soon</div>
+              <p class="product-desc">A sentence-building card game. Pull a card, grow the sentence, bank your points... or risk one more and fall through the ice.</p>
+              <div class="product-foot"><a href="games.html#thin-ice" class="btn btn-ghost" style="font-size:14px; padding:9px 14px;">Take a look</a><a href="#optin" class="btn btn-ghost" style="font-size:14px; padding:9px 14px;">Tell me when it's ready</a></div>
+            </div>
+          </article>
+          <!-- LAUNCH-DELETE END -->
+
+          <!-- THIN ICE (draft). Replace every EDIT- placeholder in this card, upload thin-ice-cover.jpg, then delete data-draft. -->
+          <article class="product" data-cat="games" data-tier="none" data-price="EDIT-PRICE" data-featured="3.5" data-seq="36.5" data-draft>
+              <a href="games.html#thin-ice" class="product-cover" aria-label="Thin Ice: Sentence-Building Card Game">
+                <span class="badge badge-yellow">New</span>
+                <img src="thin-ice-cover.jpg" alt="Thin Ice sentence-building card game cover" width="900" height="900" loading="lazy">
+              </a>
+            <div class="product-body">
+              <div class="product-kicker">Games &amp; activities</div>
+              <h3 class="product-title"><a href="games.html#thin-ice">Thin Ice: Sentence-Building Card Game</a></h3>
+              <p class="product-desc">Pull a card, grow the sentence, bank your points... or risk one more and fall through the ice. 3 levels, 8 Arctic animals, 1 to 4 players.</p>
+              <div class="product-foot">
+                <div class="price">$EDIT-PRICE<small>CAD</small></div>
+                <div class="product-actions">
+                  <a href="games.html#thin-ice" class="btn btn-ghost">Details</a>
+                  <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy</a>
+                </div>
+              </div>
+              <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+            </div>
+          </article>
+
+          <!-- LAUNCH-DELETE START: coming-soon card for My Writer's Warm-Up. At launch, delete this line, the END line, and everything between them. -->
+          <article class="product product-soon" data-cat="soon" data-tier="none" data-price="9999" data-featured="98" data-seq="98">
+            <div class="product-cover">
+              <span class="cover-soon"><span class="tag-coming">Coming soon</span><span class="t">My Writer's Warm-Up</span></span>
+            </div>
+            <div class="product-body">
+              <div class="product-kicker">Writing routines · Coming soon</div>
+              <p class="product-desc">A short routine for the student who freezes, rushes, or loses the thread. Start, keep going, and check the work.</p>
+              <div class="product-foot"><a href="warm-up.html" class="btn btn-ghost" style="font-size:14px; padding:9px 14px;">Take a look</a><a href="#optin" class="btn btn-ghost" style="font-size:14px; padding:9px 14px;">Tell me when it's ready</a></div>
+            </div>
+          </article>
+          <!-- LAUNCH-DELETE END -->
+
+          <!-- MY WRITER'S WARM-UP (draft). Replace every EDIT- placeholder in this card, upload warm-up-cover.jpg, then delete data-draft here AND on the "Writing routines" filter button near the top of the page. -->
+          <article class="product" data-cat="routines" data-tier="foundations" data-price="EDIT-PRICE" data-featured="3.6" data-seq="32" data-draft>
+              <a href="warm-up.html" class="product-cover" aria-label="My Writer's Warm-Up">
+                <span class="badge badge-yellow">New</span>
+                <img src="warm-up-cover.jpg" alt="My Writer's Warm-Up card set and student booklet" width="900" height="900" loading="lazy">
+              </a>
+            <div class="product-body">
+              <div class="product-kicker">Writing routines · Foundations</div>
+              <h3 class="product-title"><a href="warm-up.html">My Writer's Warm-Up</a></h3>
+              <p class="product-desc">A short routine for the student who freezes, rushes, or loses the thread. Start, keep going, and check the work, every time they write.</p>
+              <div class="product-foot">
+                <div class="price">$EDIT-PRICE<small>CAD</small></div>
+                <div class="product-actions">
+                  <a href="warm-up.html" class="btn btn-ghost">Details</a>
+                  <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy</a>
+                </div>
+              </div>
+              <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+            </div>
+          </article>
+          <!-- ================= END NEW PRODUCTS ================= -->
+
+          <!-- LAUNCH-DELETE START: when Composition goes live, delete this line, the END line, and everything between them -->
           <article class="product product-soon" data-cat="soon" data-tier="composition" data-price="9999" data-featured="99" data-seq="10">
             <div class="product-cover">
-              <span class="cover-soon"><span class="tag-coming">In development</span><span class="t">Composition<br>Units 10 to 12</span></span>
+              <span class="cover-soon"><span class="tag-coming">Coming soon</span><span class="t">Composition<br>Units 10 to 12</span></span>
             </div>
             <div class="product-body">
               <div class="product-kicker">Composition · Coming soon</div>
-              <p class="product-desc">The final tier of Structured Steps to Writing: essay planning and multi-genre composition.</p>
-              <div class="product-foot"><a href="#optin" class="btn btn-ghost" style="font-size:14px; padding:9px 14px;">Tell me when it's ready</a></div>
+              <p class="product-desc">The final tier of Structured Steps to Writing: opinion, informative, and narrative writing, in 3 units.</p>
+              <div class="product-foot"><a href="composition.html#whats-inside" class="btn btn-ghost" style="font-size:14px; padding:9px 14px;">See the units</a><a href="#optin" class="btn btn-ghost" style="font-size:14px; padding:9px 14px;">Tell me when it's ready</a></div>
             </div>
           </article>
+          <!-- LAUNCH-DELETE END -->
 
         </div>
 
@@ -830,7 +990,7 @@
 (function(){
   var grid = document.getElementById('productGrid');
   if(!grid) return;
-  var cards = Array.prototype.slice.call(grid.querySelectorAll('.product'));
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.product:not([data-draft])'));
   var search = document.getElementById('storeSearch');
   var sort = document.getElementById('storeSort');
   var countEl = document.getElementById('storeCount');

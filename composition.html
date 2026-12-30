@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Composition tier: Spark Literacy Innovations Group</title>
-  <meta name="description" content="Structured Steps to Writing: an explicit, systematic writing program built by OG-certified practitioners. See what makes it different.">
+  <meta name="description" content="The Composition tier of Structured Steps to Writing: Units 10 to 12, opinion, informative, and narrative writing, taught explicitly and step by step.">
   <link rel="canonical" href="https://slinnovations.com/composition.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Structured Steps to Writing: Spark Literacy Innovations Group">
-  <meta property="og:description" content="Structured Steps to Writing: an explicit, systematic writing program built by OG-certified practitioners. See what makes it different.">
+  <meta property="og:title" content="Composition tier: Spark Literacy Innovations Group">
+  <meta property="og:description" content="The Composition tier of Structured Steps to Writing: Units 10 to 12, opinion, informative, and narrative writing, taught explicitly and step by step.">
   <meta property="og:url" content="https://slinnovations.com/composition.html">
   <meta property="og:image" content="https://slinnovations.com/img-books-stack.jpg">
   <meta property="og:site_name" content="Spark Literacy Innovations Group">
@@ -43,6 +43,170 @@
     .ssw-cta p{ color:rgba(255,255,255,.8); max-width:480px; margin:0 auto 32px; }
     @media (max-width:900px){ .arc,.strip{ grid-template-columns:1fr; }
       .band{ padding:60px 0; } .strip{ text-align:center; justify-items:center; } }
+
+    /* DRAFT SWITCH: anything with data-draft stays hidden until launch.
+       To launch, delete the words data-draft from its opening tag. */
+    [data-draft] { display: none !important; }
+
+    /* IMAGE PLACEHOLDER: shows the product name until the real image is uploaded.
+       Once the image file exists with the right name, it covers this automatically. */
+    .img-ph { position: relative; aspect-ratio: 1 / 1; background: #eef3f6; border-radius: 12px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+    .img-ph::before { content: attr(data-ph); font-family: var(--font-head); font-weight: 800; font-size: 1.3rem; color: var(--blue-dark); }
+    .img-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .soon-box { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .soon-tag { display: inline-block; font-family: var(--font-head); font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: var(--yellow, #f5c842); color: var(--blue-dark); padding: 6px 12px; border-radius: 999px; }
+    .add-cart-link { display: block; margin-top: 8px; font-family: var(--font-head); font-weight: 700; font-size: 0.8rem; line-height: 1.3; color: var(--blue); text-align: center; text-decoration: underline; text-underline-offset: 2px; }
+    .add-cart-link:hover { color: var(--coral); }
+    .add-cart-link.on-dark { display: inline-block; margin-top: 0; color: #ffffff; }
+    .add-cart-link.on-dark:hover { color: var(--yellow, #f5c842); }
+
+    /* Unit cards and bundle bar (copied from framework.html so both tiers match) */
+    /* BUNDLE CTA BAR */
+    .bundle-bar {
+      background: var(--coral);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .bundle-bar-text {
+      color: var(--white);
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    .bundle-bar-text span {
+      display: block;
+      font-weight: 400;
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.8);
+      margin-top: 2px;
+    }
+    .bundle-bar-price {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 1.6rem;
+      color: var(--yellow);
+      flex-shrink: 0;
+    }
+    .bundle-bar-price s {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.5);
+      font-weight: 400;
+      margin-left: 6px;
+    }
+
+    /* UNIT CARDS */
+    .lesson-list { margin: 0 0 18px; background: var(--off-white); border-radius: 10px; padding: 12px 16px; }
+    .lesson-list summary { cursor: pointer; font-family: var(--font-head); font-weight: 700; color: var(--blue); font-size: 0.95rem; }
+    .lesson-list ol { list-style: none; margin: 12px 0 2px; padding: 0; }
+    .lesson-list li { font-size: 0.92rem; color: var(--text-mid); padding: 5px 0; border-top: 1px solid #e8eef2; }
+    .lesson-list li strong { color: var(--blue-dark); }
+    .unit-cover-ph {
+      margin-bottom:16px; border-radius:8px; aspect-ratio:1/1; display:flex; flex-direction:column;
+      align-items:center; justify-content:center; text-align:center; padding:16px;
+      background:var(--blue); color:var(--white); font-family:var(--font-head); font-weight:800; font-size:1.05rem; line-height:1.25;
+      box-shadow:var(--shadow);
+    }
+    .unit-cover-ph span { color:var(--yellow); font-size:0.8rem; letter-spacing:.1em; text-transform:uppercase; margin-bottom:8px; }
+    .unit-product-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr 260px;
+    }
+    .unit-product-body { padding: 36px; }
+    .unit-product-body h3 { font-size: 1.2rem; margin-bottom: 10px; }
+    .unit-product-body p { color: var(--text-mid); font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px; }
+    .unit-product-aside {
+      background: var(--off-white);
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-left: 1px solid #eef2f5;
+    }
+    .unit-aside-price {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 2rem;
+      color: var(--blue);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .unit-aside-sub {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+      margin-bottom: 20px;
+    }
+
+    /* WHAT'S IN EVERY UNIT */
+    .every-unit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 40px;
+    }
+    .every-unit-item {
+      background: var(--off-white);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .every-unit-item h4 { font-size: 0.93rem; margin-bottom: 6px; }
+    .every-unit-item p { font-size: 0.87rem; color: var(--text-mid); line-height: 1.6; }
+
+    /* UNIT TAGS */
+    .unit-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 0;
+    }
+    .unit-tag {
+      background: var(--blue-light);
+      color: var(--blue);
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+
+    /* NUMBER BADGE */
+    .unit-num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background: var(--blue);
+      color: var(--white);
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 0.95rem;
+      border-radius: 8px;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+    .unit-heading-row {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .unit-product-card { grid-template-columns: 1fr; }
+      .unit-product-aside { border-left: none; border-top: 1px solid #eef2f5; }
+      .every-unit-grid { grid-template-columns: 1fr; }
+      .bundle-bar { flex-direction: column; text-align: center; }
+    }
+
   </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MTDVGR5LZT"></script>
@@ -69,7 +233,7 @@
       <li><a href="contact.html">Contact</a></li>
       <li><a href="blog.html">Blog</a></li>
       <li><a href="account.html">My Account</a></li>
-      <li><a href="resources.html#optin" class="nav-cta">Free starter kit</a></li>
+      <li><a href="#ssw-optin" class="nav-cta">Free starter kit</a></li>
     </ul>
       <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
       <span></span><span></span><span></span>
@@ -84,7 +248,7 @@
   <a href="contact.html">Contact</a>
   <a href="blog.html">Blog</a>
   <a href="account.html">My Account</a>
-  <a href="resources.html#optin" class="nav-cta">Free starter kit</a>
+  <a href="#ssw-optin" class="nav-cta">Free starter kit</a>
 </div>
 <script>
 (function(){
@@ -110,7 +274,10 @@
   <div class="container" style="text-align:center;">
     <div class="eyebrow">Structured Steps to Writing</div>
     <h1 style="font-size:clamp(2rem,4vw,2.9rem); margin:14px 0 16px;">Composition</h1>
-    <p class="lede">Units 10 to 12. Essay planning and multi-genre composition. This tier is in development.</p>
+    <!-- LAUNCH-DELETE START -->
+    <p class="lede">Units 10 to 12. Opinion, informative, and narrative writing, each one planned, drafted, revised, and edited. Coming soon.</p>
+    <!-- LAUNCH-DELETE END -->
+    <p class="lede" data-draft>Units 10 to 12. Opinion, informative, and narrative writing, each one planned, drafted, revised, and edited. All 3 units are available now.</p>
   </div>
 </section>
 
@@ -145,20 +312,252 @@
   </div>
 </section>
 
-<section class="band-sm bg-pale">
-  <div class="container" style="max-width:680px;">
-    <h2 style="font-size:1.5rem; margin-bottom:22px;">The three units</h2>
 
-    <h3 style="font-size:1.1rem; color:var(--coral); margin-bottom:6px;">Unit 10, Opinion writing</h3>
-    <p style="color:var(--text-mid); margin-bottom:20px;">Opinion against fact, then structure: an introduction that states a position, body paragraphs built with STEMS, and a conclusion with a call to action. Students learn to support an opinion with evidence, move between reasons, and address a counterargument. The unit ends with a complete multi-paragraph piece, planned, drafted, revised, and edited.</p>
 
-    <h3 style="font-size:1.1rem; color:var(--coral); margin-bottom:6px;">Unit 11, Informative writing</h3>
-    <p style="color:var(--text-mid); margin-bottom:20px;">Teaching or explaining a topic rather than arguing a position. Students organize information by category, by sequence, or by comparison, and integrate facts using signal phrases. This is also where citation is taught explicitly: why we cite, signal phrases, in-text citations, and a Works Cited page.</p>
+<!-- ============ COMPOSITION UNITS (showing as coming soon) ============
+     At launch: replace every EDIT- placeholder in this section (Ctrl+F "EDIT-"),
+     delete each LAUNCH-DELETE chunk, and delete the words data-draft wherever they appear. -->
+<!-- LAUNCH-DELETE START -->
+<div class="bundle-bar" id="buy-soon">
+  <div class="bundle-bar-text">
+    The Composition tier is almost here
+    <span>All 3 units are in final editing. Join the list and we'll let you know the day they're ready.</span>
+  </div>
+  <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+    <a href="#ssw-optin" class="btn btn-sm" style="background:var(--yellow); color:var(--blue-dark);">Tell me when it's ready</a>
+    <a href="#whats-inside" class="btn btn-outline-white btn-sm">See the 3 units</a>
+  </div>
+</div>
+<!-- LAUNCH-DELETE END -->
+<div class="bundle-bar" id="buy" data-draft>
+  <div class="bundle-bar-text">
+    The full Composition tier is here
+    <span>All 3 units for $EDIT-BUNDLE-PRICE CAD ($EDIT-FULL-PRICE bought separately), or $EDIT-PRICE CAD per unit. Instructor manual, student workbook, assessment package, and multisensory resources in every unit</span>
+  </div>
+  <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+    <a href="https://payhip.com/buy?link=EDIT-BUNDLE-PAYHIP-KEY" class="btn btn-sm" style="background:var(--yellow); color:var(--blue-dark);" target="_blank">Buy all 3 units: $EDIT-BUNDLE-PRICE</a>
+    <a href="#whats-inside" class="btn btn-outline-white btn-sm">Or choose single units</a>
+    <a href="https://payhip.com/b/EDIT-BUNDLE-PAYHIP-KEY" class="add-cart-link on-dark" target="_blank" rel="noopener">Buying more? Add to cart</a>
+  </div>
+</div>
 
-    <h3 style="font-size:1.1rem; color:var(--coral); margin-bottom:6px;">Unit 12, Narrative writing</h3>
-    <p style="color:var(--text-mid); margin-bottom:0;">Characters, setting, and plot, planned with the Story Arc Planning Guide and its six beats: set the scene, introduce the problem, build the tension, face the moment, show what changed, close the story. Students work on showing rather than telling through dialogue, sensory detail, and action, then plan and draft a full narrative.</p>
+<section class="band-sm bg-pale" id="whats-inside">
+  <div class="container">
+    <h2 style="font-size:1.5rem; margin-bottom:22px; text-align:center;">The three units</h2>
+
+    <div class="unit-product-card" id="unit-10">
+      <div class="unit-product-body">
+        <div class="unit-heading-row">
+          <span class="unit-num-badge">10</span>
+          <h3 style="margin:0;">Opinion Writing</h3>
+        </div>
+        <p style="color:var(--text-mid); font-size:0.98rem; line-height:1.7; margin-bottom:14px;">Opinion against fact first, then structure: an introduction that states a position, body paragraphs built with STEMS, and a conclusion with a call to action.</p>
+        <p style="color:var(--text-mid); font-size:0.98rem; line-height:1.7; margin-bottom:14px;">Students learn to support an opinion with evidence, move between reasons, and address a counterargument. The unit ends with a complete multi-paragraph piece, planned, drafted, revised, and edited. Builds on Units 5 to 9.</p>
+        <!-- EDIT: confirm the Assessment package box matches what ships with Unit 10. The other 3 boxes come from the lesson files. -->
+        <div class="every-unit-grid" style="margin:6px 0 20px;">
+          <div class="every-unit-item">
+            <h4>Instructor manual</h4>
+            <p>10 fully scripted 15-minute lessons with SAY, DO, and ASK for every step, plus differentiation options.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Student workbook</h4>
+            <p>Practice for every lesson, with answers and teaching notes in the instructor manual.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Multisensory resource pack</h4>
+            <p>Fact and opinion sort cards, paragraph job cards, STEMS label cards and sentence strips, and CAMPS letter cards. Students plan the whole essay in the Opinion Essay Planning Guide.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Assessment package</h4>
+            <p>Baseline and final assessments with scoring guides and growth analysis.</p>
+          </div>
+        </div>
+        <details class="lesson-list">
+          <summary>See all 10 lessons</summary>
+          <ol>
+            <li><strong>Lesson 1:</strong> What Is Opinion Writing? (Part 1)</li>
+            <li><strong>Lesson 2:</strong> What Is Opinion Writing? (Part 2)</li>
+            <li><strong>Lesson 3:</strong> Supporting Opinions with Reasons (Part 1)</li>
+            <li><strong>Lesson 4:</strong> Supporting Opinions with Reasons (Part 2)</li>
+            <li><strong>Lesson 5:</strong> Addressing Counterarguments (Part 1)</li>
+            <li><strong>Lesson 6:</strong> Addressing Counterarguments (Part 2)</li>
+            <li><strong>Lesson 7:</strong> Introductions and Conclusions (Part 1)</li>
+            <li><strong>Lesson 8:</strong> Introductions and Conclusions (Part 2)</li>
+            <li><strong>Lesson 9:</strong> Opinion Writing Capstone (Part 1)</li>
+            <li><strong>Lesson 10:</strong> Opinion Writing Capstone (Part 2)</li>
+          </ol>
+        </details>
+        <div class="unit-tags">
+          <span class="unit-tag">Opinion writing</span>
+          <span class="unit-tag">Evidence</span>
+          <span class="unit-tag">Counterarguments</span>
+          <span class="unit-tag">STEMS</span>
+          <span class="unit-tag">Essay Planning Guide</span>
+        </div>
+      </div>
+      <div class="unit-product-aside">
+        <div class="img-ph" data-ph="Unit 10" style="width:100%; margin-bottom:16px; border-radius:8px; overflow:hidden; box-shadow:var(--shadow);">
+          <img src="tpt-unit10-inside.jpg" alt="What's inside Unit 10: instructor manual, student workbook, multisensory resource pack, and assessment package" width="900" height="900" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <!-- LAUNCH-DELETE START -->
+        <div style="text-align:center;"><span class="soon-tag">Coming soon</span>
+        <a href="#ssw-optin" class="btn btn-blue btn-sm" style="width:100%; text-align:center; box-sizing:border-box; margin-top:14px;">Tell me when it's ready</a></div>
+        <!-- LAUNCH-DELETE END -->
+        <div data-draft>
+        <div class="unit-aside-price">$EDIT-PRICE <span style="font-size:0.8rem; color:var(--text-light); font-weight:400;">CAD</span></div>
+        <div class="unit-aside-sub">One-time purchase<br>Instant access</div>
+        <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-blue btn-sm" target="_blank" style="width:100%; text-align:center; box-sizing:border-box;">Buy now</a>
+        <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+        <p style="font-size:11px; color:var(--text-light); margin-top:10px;">Or get all 3 for <a href="#buy" style="color:var(--coral);">$EDIT-BUNDLE-PRICE</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="unit-product-card" id="unit-11" style="margin-top:32px;">
+      <div class="unit-product-body">
+        <div class="unit-heading-row">
+          <span class="unit-num-badge">11</span>
+          <h3 style="margin:0;">Informative Writing</h3>
+        </div>
+        <p style="color:var(--text-mid); font-size:0.98rem; line-height:1.7; margin-bottom:14px;">Teaching or explaining a topic instead of arguing a position. Students organize information by category, by sequence, or by comparison, and work facts in using signal phrases.</p>
+        <p style="color:var(--text-mid); font-size:0.98rem; line-height:1.7; margin-bottom:14px;">This is also where citation is taught explicitly: why we cite, signal phrases, in-text citations, and a Works Cited page.</p>
+        <!-- EDIT: confirm the Assessment package box matches what ships with Unit 11. The other 3 boxes come from the lesson files. -->
+        <div class="every-unit-grid" style="margin:6px 0 20px;">
+          <div class="every-unit-item">
+            <h4>Instructor manual</h4>
+            <p>13 fully scripted 15-minute lessons with SAY, DO, and ASK for every step, plus differentiation options.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Student workbook</h4>
+            <p>Practice for every lesson, with answers and teaching notes in the instructor manual.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Multisensory resource pack</h4>
+            <p>Jot note and group header cards, organizing pattern and comparison word cards, build-a-citation and build-a-quote tiles, and Works Cited pieces.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Assessment package</h4>
+            <p>Baseline and final assessments with scoring guides and growth analysis.</p>
+          </div>
+        </div>
+        <!-- EDIT: Lessons 1 and 13 weren't in the files Michelle sent. Fill in their titles. -->
+        <details class="lesson-list">
+          <summary>See all 13 lessons</summary>
+          <ol>
+            <li><strong>Lesson 1:</strong> EDIT-LESSON-TITLE</li>
+            <li><strong>Lesson 2:</strong> What Is Informative Writing? (Part 2)</li>
+            <li><strong>Lesson 3:</strong> Informative Writing Structure (Part 1)</li>
+            <li><strong>Lesson 4:</strong> Informative Writing Structure (Part 2)</li>
+            <li><strong>Lesson 5:</strong> Organizing Information (Part 1)</li>
+            <li><strong>Lesson 6:</strong> Organizing Information (Part 2)</li>
+            <li><strong>Lesson 7:</strong> Citing Your Sources (Part 1)</li>
+            <li><strong>Lesson 8:</strong> Quoting Your Sources</li>
+            <li><strong>Lesson 9:</strong> Citing Your Sources (Part 2)</li>
+            <li><strong>Lesson 10:</strong> Using Facts and Details (Part 1)</li>
+            <li><strong>Lesson 11:</strong> Using Facts and Details (Part 2)</li>
+            <li><strong>Lesson 12:</strong> Capstone (Part 1)</li>
+            <li><strong>Lesson 13:</strong> EDIT-LESSON-TITLE</li>
+          </ol>
+        </details>
+        <div class="unit-tags">
+          <span class="unit-tag">Informative writing</span>
+          <span class="unit-tag">Organizing information</span>
+          <span class="unit-tag">Signal phrases</span>
+          <span class="unit-tag">Citation</span>
+          <span class="unit-tag">Works Cited</span>
+        </div>
+      </div>
+      <div class="unit-product-aside">
+        <div class="img-ph" data-ph="Unit 11" style="width:100%; margin-bottom:16px; border-radius:8px; overflow:hidden; box-shadow:var(--shadow);">
+          <img src="tpt-unit11-inside.jpg" alt="What's inside Unit 11: instructor manual, student workbook, multisensory resource pack, and assessment package" width="900" height="900" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <!-- LAUNCH-DELETE START -->
+        <div style="text-align:center;"><span class="soon-tag">Coming soon</span>
+        <a href="#ssw-optin" class="btn btn-blue btn-sm" style="width:100%; text-align:center; box-sizing:border-box; margin-top:14px;">Tell me when it's ready</a></div>
+        <!-- LAUNCH-DELETE END -->
+        <div data-draft>
+        <div class="unit-aside-price">$EDIT-PRICE <span style="font-size:0.8rem; color:var(--text-light); font-weight:400;">CAD</span></div>
+        <div class="unit-aside-sub">One-time purchase<br>Instant access</div>
+        <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-blue btn-sm" target="_blank" style="width:100%; text-align:center; box-sizing:border-box;">Buy now</a>
+        <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+        <p style="font-size:11px; color:var(--text-light); margin-top:10px;">Or get all 3 for <a href="#buy" style="color:var(--coral);">$EDIT-BUNDLE-PRICE</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="unit-product-card" id="unit-12" style="margin-top:32px;">
+      <div class="unit-product-body">
+        <div class="unit-heading-row">
+          <span class="unit-num-badge">12</span>
+          <h3 style="margin:0;">Narrative Writing</h3>
+        </div>
+        <p style="color:var(--text-mid); font-size:0.98rem; line-height:1.7; margin-bottom:14px;">Characters, setting, and plot, planned with the Story Arc Planning Guide and its six beats: set the scene, introduce the problem, build the tension, face the moment, show what changed, close the story.</p>
+        <p style="color:var(--text-mid); font-size:0.98rem; line-height:1.7; margin-bottom:14px;">Students learn to show instead of tell through dialogue, the senses, and action, and build each paragraph with Set it. Show it. Connect it. Then they draft a full story, beat by beat.</p>
+        <!-- EDIT: confirm the Assessment package box matches what ships with Unit 12. The other 3 boxes come from the lesson files. -->
+        <div class="every-unit-grid" style="margin:6px 0 20px;">
+          <div class="every-unit-item">
+            <h4>Instructor manual</h4>
+            <p>12 fully scripted 15-minute lessons with SAY, DO, and ASK for every step, plus differentiation options.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Student workbook</h4>
+            <p>Practice for every lesson, with answers and teaching notes in the instructor manual.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Multisensory resource pack</h4>
+            <p>Story element cards, six beat cards, dialogue strips, five senses cards, and Set it, Show it, Connect it cards, plus the Story Arc Planning Guide.</p>
+          </div>
+          <div class="every-unit-item">
+            <h4>Assessment package</h4>
+            <p>Baseline and final assessments with scoring guides and growth analysis.</p>
+          </div>
+        </div>
+        <details class="lesson-list">
+          <summary>See all 12 lessons</summary>
+          <ol>
+            <li><strong>Lesson 1:</strong> What Is Narrative Writing?</li>
+            <li><strong>Lesson 2:</strong> What Makes a Story Move</li>
+            <li><strong>Lesson 3:</strong> The Story Arc</li>
+            <li><strong>Lesson 4:</strong> Planning Your Story Arc</li>
+            <li><strong>Lesson 5:</strong> Show, Don't Tell: Dialogue</li>
+            <li><strong>Lesson 6:</strong> Show, Don't Tell: Senses and Actions</li>
+            <li><strong>Lesson 7:</strong> Set It. Show It. Connect It.</li>
+            <li><strong>Lesson 8:</strong> Building to the Climax</li>
+            <li><strong>Lesson 9:</strong> Drafting the Beginning</li>
+            <li><strong>Lesson 10:</strong> Drafting the Middle</li>
+            <li><strong>Lesson 11:</strong> Writing the Ending</li>
+            <li><strong>Lesson 12:</strong> Revising and Editing</li>
+          </ol>
+        </details>
+        <div class="unit-tags">
+          <span class="unit-tag">Narrative writing</span>
+          <span class="unit-tag">Story Arc Planning Guide</span>
+          <span class="unit-tag">Dialogue</span>
+          <span class="unit-tag">Sensory detail</span>
+          <span class="unit-tag">Show, don't tell</span>
+        </div>
+      </div>
+      <div class="unit-product-aside">
+        <div class="img-ph" data-ph="Unit 12" style="width:100%; margin-bottom:16px; border-radius:8px; overflow:hidden; box-shadow:var(--shadow);">
+          <img src="tpt-unit12-inside.jpg" alt="What's inside Unit 12: instructor manual, student workbook, multisensory resource pack, and assessment package" width="900" height="900" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <!-- LAUNCH-DELETE START -->
+        <div style="text-align:center;"><span class="soon-tag">Coming soon</span>
+        <a href="#ssw-optin" class="btn btn-blue btn-sm" style="width:100%; text-align:center; box-sizing:border-box; margin-top:14px;">Tell me when it's ready</a></div>
+        <!-- LAUNCH-DELETE END -->
+        <div data-draft>
+        <div class="unit-aside-price">$EDIT-PRICE <span style="font-size:0.8rem; color:var(--text-light); font-weight:400;">CAD</span></div>
+        <div class="unit-aside-sub">One-time purchase<br>Instant access</div>
+        <a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-blue btn-sm" target="_blank" style="width:100%; text-align:center; box-sizing:border-box;">Buy now</a>
+        <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+        <p style="font-size:11px; color:var(--text-light); margin-top:10px;">Or get all 3 for <a href="#buy" style="color:var(--coral);">$EDIT-BUNDLE-PRICE</a></p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
+<!-- ============ END COMPOSITION UNITS ============ -->
+
 
 <section class="band">
   <div class="container" style="max-width:680px;">
@@ -172,10 +571,10 @@
   <div class="container">
     <div class="strip">
       <div>
-        <h3>Start where your student is now</h3>
-        <p>Composition is a while away. Foundations and Framework are ready today, and they are what a student needs before this tier will make any sense.</p>
+        <h3>Not sure your student is ready for Composition?</h3>
+        <p>Composition builds on everything in Foundations and Framework. The Placement Screener takes about 20 minutes and shows you exactly which unit your student should start in.</p>
       </div>
-      <a href="ssw.html" class="btn btn-coral btn-lg">See the tiers</a>
+      <a href="screener.html" class="btn btn-coral btn-lg">See the screener</a>
     </div>
   </div>
 </section>

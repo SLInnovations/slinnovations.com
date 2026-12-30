@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>My Writer's Warm-Up: Spark Literacy Innovations Group</title>
+  <meta name="description" content="A short before-and-after writing routine for students who freeze, rush, or lose the thread. Cards, a student booklet, and a teacher guide that fit beside every SSW lesson.">
+  <link rel="canonical" href="https://slinnovations.com/warm-up.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="My Writer's Warm-Up: Spark Literacy Innovations Group">
+  <meta property="og:description" content="A short before-and-after writing routine for students who freeze, rush, or lose the thread. Cards, a student booklet, and a teacher guide that fit beside every SSW lesson.">
+  <meta property="og:url" content="https://slinnovations.com/warm-up.html">
+  <meta property="og:image" content="https://slinnovations.com/warm-up-cover.jpg">
+  <meta property="og:site_name" content="Spark Literacy Innovations Group">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    [data-draft] { display: none !important; }
+    .pp { padding: 64px 0; }
+    .pp-narrow { max-width: 680px; margin: 0 auto; }
+    .pp-narrow p { color: var(--text-mid); margin-bottom: 16px; font-size: 1.05rem; }
+    .pp-narrow h2 { font-size: 1.6rem; margin-bottom: 14px; }
+    .pp-pale { background: var(--off-white); }
+    .pp-kicker { font-family: var(--font-head); font-weight: 800; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--coral); margin-bottom: 8px; }
+    .pp-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 28px auto 0; }
+    .pp-step-card { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 28px; }
+    .pp-step-card h3 { font-size: 1.2rem; margin-bottom: 4px; }
+    .pp-step-card .when { font-size: .9rem; color: var(--text-light); margin-bottom: 14px; }
+    .pp-step-card ol { margin: 0; padding-left: 20px; }
+    .pp-step-card li { color: var(--text-mid); padding: 5px 0; }
+    .pp-step-card li strong { color: var(--blue-dark); }
+    .pp-item { display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: start; max-width: 960px; margin: 0 auto; }
+    .pp-img img { width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); display: block; }
+    .pp-img { position: sticky; top: 140px; }
+    .pp-item h2 { font-size: 1.6rem; margin-bottom: 12px; }
+    .pp-item p { color: var(--text-mid); margin-bottom: 14px; }
+    .pp-sub { font-size: 1rem; margin: 18px 0 4px; color: var(--blue-dark); }
+    .pp-item ul { list-style: none; margin: 0 0 16px; }
+    .pp-item li { color: var(--text-mid); padding: 5px 0 5px 24px; position: relative; font-size: .97rem; }
+    .pp-item li::before { content: '\2713'; color: var(--coral); font-weight: 700; position: absolute; left: 0; }
+    .pp-note { font-size: .93rem; background: var(--off-white); border-radius: 8px; padding: 10px 14px; }
+    .pp-buy { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 8px; }
+    .pp-price { font-family: var(--font-head); font-weight: 800; font-size: 1.6rem; color: var(--blue-dark); }
+    .pp-price small { font-size: .8rem; color: var(--text-light); font-weight: 600; margin-left: 3px; }
+    .pp-band { background: var(--blue-dark); border-radius: var(--radius-lg); padding: 40px 44px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; max-width: 960px; margin: 0 auto; }
+    .pp-band h3 { color: var(--white); font-size: 1.35rem; margin-bottom: 6px; }
+    .pp-band p { color: rgba(255,255,255,.8); max-width: 52ch; }
+    .add-cart-link { display: block; margin-top: 8px; font-family: var(--font-head); font-weight: 700; font-size: 0.8rem; line-height: 1.3; color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+    .add-cart-link:hover { color: var(--coral); }
+
+    /* IMAGE PLACEHOLDER: shows the product name until the real image is uploaded.
+       Once the image file exists with the right name, it covers this automatically. */
+    .img-ph { position: relative; aspect-ratio: 1 / 1; background: #eef3f6; border-radius: 12px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+    .img-ph::before { content: attr(data-ph); font-family: var(--font-head); font-weight: 800; font-size: 1.3rem; color: var(--blue-dark); }
+    .img-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .soon-box { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .soon-tag { display: inline-block; font-family: var(--font-head); font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: var(--yellow, #f5c842); color: var(--blue-dark); padding: 6px 12px; border-radius: 999px; }
+    @media (max-width: 800px) {
+      .pp-steps, .pp-item { grid-template-columns: 1fr; gap: 24px; }
+      .pp-img { max-width: 340px; position: static; }
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MTDVGR5LZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MTDVGR5LZT');
+</script>
+</head>
+<body>
+<div id="launch-banner" style="background:var(--blue-dark); color:var(--white); padding:10px 24px; text-align:center; font-family:var(--font-head); font-size:14px; font-weight:700; position:relative; z-index:200;"><span style="color:var(--yellow);">Units 1 through 9 are available now.</span>&nbsp;&nbsp;<span style="color:rgba(255,255,255,0.85); font-weight:400;">Foundations and Framework are complete.</span>&nbsp;&nbsp;<a href="ssw.html#tiers" style="color:var(--yellow); text-decoration:underline; font-size:13px;">See the tiers</a></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="Spark Literacy Innovations Group">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resources.html">Shop</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="account.html">My Account</a></li>
+      <li><a href="resources.html#optin" class="nav-cta">Free starter kit</a></li>
+    </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+</div>
+</nav>
+<div class="nav-mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="resources.html">Shop</a>
+  <a href="workshops.html">Workshops</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="blog.html">Blog</a>
+  <a href="account.html">My Account</a>
+  <a href="resources.html#optin" class="nav-cta">Free starter kit</a>
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('hamburger');
+  var menu = document.getElementById('mobileMenu');
+  if(!btn || !menu) return;
+  btn.addEventListener('click', function(){
+    btn.classList.toggle('open');
+    menu.classList.toggle('open');
+    document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      btn.classList.remove('open');
+      menu.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+})();
+</script>
+
+<!-- PAGE HERO -->
+<div class="page-hero" style="background:var(--blue); min-height:220px;">
+  <div class="page-hero-bg" style="background-image:url('img-pencil-notebook.jpg');"></div>
+  <div class="page-hero-content">
+    <div class="hero-eyebrow">A writing routine for every lesson</div>
+    <h1>My Writer's Warm-Up</h1>
+    <p>A way to start, keep going, and check the work, every time your student writes.</p>
+  </div>
+</div>
+
+<!-- THE STUDENT WE ALL KNOW -->
+<section class="pp">
+  <div class="container pp-narrow">
+    <div class="accent-bar" style="margin-bottom:18px;"></div>
+    <h2>"I don't know what to write."</h2>
+    <p>You slide the workbook across the table. Your student picks up the pencil. Puts it down. Picks it up again. Ten minutes later, there's one sentence on the page. Maybe.</p>
+    <p>Or it's the student who writes 3 lines in a rush and says "Done." Or the one who starts strong and loses the thread halfway through. Often it's the same student, in the same week.</p>
+    <p>These students usually know more about writing than they can show. Something gets in the way between what they know and the words on the page. Writing asks them to get started, hold a plan in mind, keep going when it's hard, manage the "I'm bad at this" feelings, and check their own work, all at once. Those are executive function skills, and writing puts every one of them on the page at the same time.</p>
+    <p><strong>Structured Steps to Writing teaches the writing. My Writer's Warm-Up teaches the managing.</strong></p>
+  </div>
+</section>
+
+<!-- THE ROUTINE -->
+<section class="pp pp-pale">
+  <div class="container">
+    <div class="pp-narrow" style="text-align:center;">
+      <div class="pp-kicker">The routine</div>
+      <h2>2 halves, 4 steps each</h2>
+      <p>The steps never change, so your student always knows what comes next. Once it's familiar, the Warm-Up takes about a minute and the Cool-Down takes 1 or 2.</p>
+    </div>
+    <div class="pp-steps">
+      <div class="pp-step-card">
+        <h3>Warm-Up</h3>
+        <div class="when">Before I write</div>
+        <ol>
+          <li><strong>Check in.</strong> How do I feel about writing today?</li>
+          <li><strong>Set my goal.</strong> I pick 1 goal from my goal cards.</li>
+          <li><strong>Get my tools.</strong> Do I have what I need?</li>
+          <li><strong>Make my first move.</strong> Who or what is my sentence about?</li>
+        </ol>
+      </div>
+      <div class="pp-step-card">
+        <h3>Cool-Down</h3>
+        <div class="when">After I write</div>
+        <ol>
+          <li><strong>Check my goal.</strong> Did I meet it? I show where.</li>
+          <li><strong>Colour it in.</strong> 1 box on my graph for each sentence that met my goal.</li>
+          <li><strong>Be proud.</strong> One thing I did well today.</li>
+          <li><strong>Plan next time.</strong> What helped? What will I try next?</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE + BUY -->
+<!-- EDIT: before launch, check this list matches the final bundle exactly. It's written from the October 2026 pilot kit and teacher guide draft. -->
+<section class="pp" id="buy">
+  <div class="container">
+    <div class="pp-item">
+      <div class="pp-img img-ph" data-ph="My Writer's Warm-Up"><img src="warm-up-cover.jpg" alt="My Writer's Warm-Up card set and student booklet" width="900" height="900" loading="lazy" onerror="this.style.display='none'"></div>
+      <div>
+        <div class="pp-kicker">Writing routine · Foundations</div>
+        <h2>What's inside</h2>
+        <p>We teach this routine the way we teach everything else: explicitly, one step at a time. You model it first, out loud, including a moment where you get stuck and work your way out. Then your student takes over, and the prompts fade as it becomes a habit.</p>
+        <h3 class="pp-sub">The card set</h3>
+        <ul>
+          <li>Warm-Up and Cool-Down cards your student ticks off with a dry-erase marker</li>
+          <li>A When I'm Stuck card with coping words, what-to-do-next questions, and space for the student's own words</li>
+          <li>An Any-Day Goals card, plus a goal card for each Foundations unit, every goal tagged with the lesson it opens after</li>
+        </ul>
+        <h3 class="pp-sub">The student booklet</h3>
+        <ul>
+          <li>My Writing Graph, where your student colours 1 box for each sentence that met their goal</li>
+          <li>My Goal Collection, My Stuck Plan, and Ways to Calm My Brain</li>
+          <li>Me as a Writer and Look How Far I've Come, to compare the start and end of the tier</li>
+        </ul>
+        <h3 class="pp-sub">The teacher guide</h3>
+        <ul>
+          <li>Word-for-word scripts to introduce the Warm-Up and the Cool-Down</li>
+          <li>An "If this happens" table for the moments that come up most</li>
+          <li>How to read the graph, nudge a goal up or back, and fade the supports</li>
+        </ul>
+        <p class="pp-note">Good to know: it sits beside every Foundations lesson and changes none of them. It works 1:1 or in small groups, in person or online. It's a teaching routine, so questions about a student's attention, anxiety, or wellbeing still belong with the right professional.</p>
+        <!-- LAUNCH-DELETE START -->
+        <div class="soon-box"><span class="soon-tag">Coming soon</span><a href="resources.html#optin" class="btn btn-coral">Tell me when it's ready</a></div>
+        <!-- LAUNCH-DELETE END -->
+        <!-- LAUNCH: replace both EDIT-PRICE and both EDIT-PAYHIP-KEY below, then delete the words data-draft on the next line. -->
+        <div data-draft>
+        <div class="pp-buy"><span class="pp-price">$EDIT-PRICE<small>CAD</small></span><a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy $EDIT-PRICE</a></div>
+        <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILT FROM PRACTICE -->
+<section class="pp pp-pale">
+  <div class="container pp-narrow">
+    <div class="accent-bar" style="margin-bottom:18px;"></div>
+    <h2>Built at the table</h2>
+    <p>My Writer's Warm-Up comes from more than 25 years of combined experience sitting beside students who struggle to get words onto a page, and from our work as executive function coaches. It's shaped from well-established teaching practices: setting a goal, talking yourself through a hard moment, and checking your own work.</p>
+    <p>We tried it with our own students first. What worked stayed. What didn't, we changed.</p>
+  </div>
+</section>
+
+<section class="pp">
+  <div class="container">
+    <div class="pp-band">
+      <div>
+        <h3>New to Structured Steps to Writing?</h3>
+        <p>The Warm-Up wraps around the writing time in every SSW lesson. See how the 15-minute lessons work.</p>
+      </div>
+      <a href="ssw.html" class="btn btn-coral">How SSW works →</a>
+    </div>
+    <p style="text-align:center; color:var(--text-light); font-size:.88rem; margin-top:28px;">Secure checkout through Payhip. Your files arrive by email right after checkout. <a href="resources.html#shop" style="color:var(--coral);">Back to the shop</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <img src="SLI-logo.svg" alt="Spark Literacy Innovations Group" style="height:72px; width:auto; margin:0 auto 16px; display:block; mix-blend-mode:lighten; filter:brightness(1.1);">
+  <div class="footer-tagline"><a href="mailto:hello@slinnovations.com" style="color:rgba(255,255,255,0.55); text-decoration:none;">hello@slinnovations.com</a></div>
+  <ul class="footer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Shop</a></li>
+    <li><a href="ssw.html">SSW</a></li>
+    <li><a href="workshops.html">Workshops</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <hr class="footer-divider">
+  <ul class="footer-links" style="margin-bottom:16px;">
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="terms.html">Terms &amp; Conditions</a></li>
+    <li><a href="refund.html">Refund Policy</a></li>
+    <li><a href="license.html">Licence Terms of Use</a></li>
+  </ul>
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/sparkliteracyinnovations" target="_blank" rel="noopener" aria-label="Follow Spark Literacy Innovations on Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/spark_literacy_innovations" target="_blank" rel="noopener" aria-label="Follow Spark Literacy Innovations on Instagram">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" style="fill:none;stroke:rgba(255,255,255,0.75);stroke-width:1.5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" style="fill:none;stroke:rgba(255,255,255,0.75);stroke-width:1.5"/><circle cx="17.5" cy="6.5" r="1.5" style="fill:rgba(255,255,255,0.75)"/></svg>
+    </a>
+    <a href="https://ca.pinterest.com/sparkliteracyinnovations/" target="_blank" rel="noopener" aria-label="Follow Spark Literacy Innovations on Pinterest">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .89-.57 2.23-.87 3.47-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.09.19.07.29-.08.32-.25 1.04-.28 1.18-.04.19-.14.23-.32.14-1.25-.58-2.03-2.42-2.03-3.89 0-3.15 2.29-6.05 6.61-6.05 3.47 0 6.16 2.47 6.16 5.77 0 3.45-2.17 6.22-5.19 6.22-1.01 0-1.97-.53-2.3-1.15l-.62 2.33c-.23.87-.84 1.96-1.25 2.62.94.29 1.94.45 2.97.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+    </a>
+  </div>
+  <div class="footer-copy" style="margin-bottom:6px;">Prices shown in Canadian dollars (CAD), plus applicable taxes.</div>
+  <div class="footer-copy">© 2026 Spark Literacy Innovations Group. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

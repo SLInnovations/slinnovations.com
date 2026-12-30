@@ -58,6 +58,16 @@
     .gp-item .add-cart-link { text-align: left; }
     .add-cart-link.on-dark { display: inline-block; margin-top: 0; color: #ffffff; }
     .add-cart-link.on-dark:hover { color: var(--yellow, #f5c842); }
+    /* DRAFT SWITCH: anything with data-draft stays hidden until launch. To launch, delete the words data-draft from its opening tag. */
+    [data-draft] { display: none !important; }
+
+    /* IMAGE PLACEHOLDER: shows the product name until the real image is uploaded.
+       Once the image file exists with the right name, it covers this automatically. */
+    .img-ph { position: relative; aspect-ratio: 1 / 1; background: #eef3f6; border-radius: 12px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+    .img-ph::before { content: attr(data-ph); font-family: var(--font-head); font-weight: 800; font-size: 1.3rem; color: var(--blue-dark); }
+    .img-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .soon-box { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .soon-tag { display: inline-block; font-family: var(--font-head); font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; background: var(--yellow, #f5c842); color: var(--blue-dark); padding: 6px 12px; border-radius: 999px; }
   </style>
 </head>
 <body>
@@ -196,6 +206,34 @@
         <a href="https://payhip.com/b/qCK1b" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
       </div>
     </div>
+    <!-- ============ THIN ICE (coming soon) ============
+         Showing now as COMING SOON. LAUNCH STEPS (full details in the How-To guide):
+         1. Replace both EDIT-PRICE spots below with the price, numbers only, e.g. 12.99
+         2. Replace both EDIT-PAYHIP-KEY spots below with the code from the Payhip link
+         3. Delete the LAUNCH-DELETE chunk (the Coming soon line)
+         4. Delete the words data-draft from the buy line below it
+         The cover appears by itself once thin-ice-cover.jpg is uploaded.
+    -->
+    <div class="gp-item" id="thin-ice">
+      <div class="gp-img img-ph" data-ph="Thin Ice"><img src="thin-ice-cover.jpg" alt="Thin Ice sentence-building card game cover" width="900" height="900" loading="lazy" onerror="this.style.display='none'"></div>
+      <div>
+        <div class="gp-kicker">Card game · 1 to 4 players</div>
+        <h2>Thin Ice</h2>
+        <p>It all starts with one sentence: <em>The walrus swam.</em> On each turn, your student pulls a card and adds a new part. A describing word. A how word. A where or when phrase. The sentence grows, and so do the points.</p><p>Then comes the big question. Stop and bank the points, or pull one more? Somewhere in the pile are CRACK cards, and pulling one before you bank sends the sentence through the ice. That choice is the game. The learning happens with every card, because your student decides where each part goes, slides the cards apart to make room, and reads the whole sentence aloud to check it.</p><p>Three levels grow with your student, from describing words and where/when phrases, to varied beginnings with a comma, to appositives and joining words built from facts about 8 Arctic animals.</p>
+        <h3 class="gp-sub">What's inside</h3>
+        <ul><li>8 Arctic animal starter sets and 8 fact cards</li><li>90 ice cards across 3 levels, plus 6 blank cards for your own words</li><li>2 Where Does It Go? player aids and an Ice Key for the adult</li><li>An Ice Log for checking sentences with CAMPS, and a Scorecard</li><li>How to Play, Ideas and Tips, and a printing guide</li></ul>
+        <p class="gp-note">Builds: sentence expansion with describing words, how words, and where/when phrases, varied beginnings and commas after a front phrase, appositives, and joining ideas with because and , and.</p>
+        <p class="gp-note">Good to know: Quick Play takes about 10 minutes, so a game fits at the end of a lesson. Long Play takes about 15. Works 1:1 with you as the other player, or with up to 4 players. Levels 1 to 3 line up with SSW Units 2 to 4, and you don't need SSW to play.</p>
+        <!-- LAUNCH-DELETE START -->
+        <div class="soon-box"><span class="soon-tag">Coming soon</span><a href="resources.html#optin" class="btn btn-coral">Tell me when it's ready</a></div>
+        <!-- LAUNCH-DELETE END -->
+        <div data-draft>
+        <div class="gp-buy"><span class="gp-price">$EDIT-PRICE<small>CAD</small></span><a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy $EDIT-PRICE</a></div>
+        <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+        </div>
+      </div>
+    </div>
+    <!-- ============ END THIN ICE ============ -->
     <div class="gp-band">
       <div>
         <h3>Need more than practice?</h3>

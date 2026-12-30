@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!--
+  ================= MASTER PRODUCT PAGE TEMPLATE =================
+  HOW TO USE (full steps in the How-To guide):
+  1. In GitHub, open this file and copy everything (Ctrl+A, Ctrl+C).
+  2. Click Add file > Create new file. Name it after the product, lowercase with hyphens, e.g. pour-it-out.html
+  3. Paste, then Ctrl+F "EDIT-" and replace every placeholder. EDIT-PAGE-NAME is the file name you chose.
+  4. Delete any section you don't need (each one is marked with a comment).
+  5. Keep the noindex line until launch day. Then delete it and add the page to sitemap.xml.
+  Never edit or rename this template itself. It stays blank for next time.
+  ================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!-- LAUNCH: delete the next line (the noindex tag) on launch day so Google can find this page. -->
+  <meta name="robots" content="noindex">
+  <title>EDIT-PRODUCT-NAME: Spark Literacy Innovations Group</title>
+  <meta name="description" content="EDIT-ONE-SENTENCE-DESCRIPTION (about 150 characters, shows in Google results)">
+  <link rel="canonical" href="https://slinnovations.com/EDIT-PAGE-NAME.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EDIT-PRODUCT-NAME: Spark Literacy Innovations Group">
+  <meta property="og:description" content="EDIT-ONE-SENTENCE-DESCRIPTION (about 150 characters, shows in Google results)">
+  <meta property="og:url" content="https://slinnovations.com/EDIT-PAGE-NAME.html">
+  <meta property="og:image" content="https://slinnovations.com/EDIT-IMAGE-NAME.jpg">
+  <meta property="og:site_name" content="Spark Literacy Innovations Group">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .pp { padding: 64px 0; }
+    .pp-narrow { max-width: 680px; margin: 0 auto; }
+    .pp-narrow p { color: var(--text-mid); margin-bottom: 16px; font-size: 1.05rem; }
+    .pp-narrow h2 { font-size: 1.6rem; margin-bottom: 14px; }
+    .pp-pale { background: var(--off-white); }
+    .pp-kicker { font-family: var(--font-head); font-weight: 800; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--coral); margin-bottom: 8px; }
+    .pp-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 28px auto 0; }
+    .pp-step-card { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 28px; }
+    .pp-step-card h3 { font-size: 1.2rem; margin-bottom: 4px; }
+    .pp-step-card .when { font-size: .9rem; color: var(--text-light); margin-bottom: 14px; }
+    .pp-step-card ol { margin: 0; padding-left: 20px; }
+    .pp-step-card li { color: var(--text-mid); padding: 5px 0; }
+    .pp-step-card li strong { color: var(--blue-dark); }
+    .pp-item { display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: start; max-width: 960px; margin: 0 auto; }
+    .pp-img img { width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); display: block; }
+    .pp-img { position: sticky; top: 140px; }
+    .pp-item h2 { font-size: 1.6rem; margin-bottom: 12px; }
+    .pp-item p { color: var(--text-mid); margin-bottom: 14px; }
+    .pp-sub { font-size: 1rem; margin: 18px 0 4px; color: var(--blue-dark); }
+    .pp-item ul { list-style: none; margin: 0 0 16px; }
+    .pp-item li { color: var(--text-mid); padding: 5px 0 5px 24px; position: relative; font-size: .97rem; }
+    .pp-item li::before { content: '\2713'; color: var(--coral); font-weight: 700; position: absolute; left: 0; }
+    .pp-note { font-size: .93rem; background: var(--off-white); border-radius: 8px; padding: 10px 14px; }
+    .pp-buy { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 8px; }
+    .pp-price { font-family: var(--font-head); font-weight: 800; font-size: 1.6rem; color: var(--blue-dark); }
+    .pp-price small { font-size: .8rem; color: var(--text-light); font-weight: 600; margin-left: 3px; }
+    .pp-band { background: var(--blue-dark); border-radius: var(--radius-lg); padding: 40px 44px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; max-width: 960px; margin: 0 auto; }
+    .pp-band h3 { color: var(--white); font-size: 1.35rem; margin-bottom: 6px; }
+    .pp-band p { color: rgba(255,255,255,.8); max-width: 52ch; }
+    .add-cart-link { display: block; margin-top: 8px; font-family: var(--font-head); font-weight: 700; font-size: 0.8rem; line-height: 1.3; color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+    .add-cart-link:hover { color: var(--coral); }
+    @media (max-width: 800px) {
+      .pp-steps, .pp-item { grid-template-columns: 1fr; gap: 24px; }
+      .pp-img { max-width: 340px; position: static; }
+    }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MTDVGR5LZT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MTDVGR5LZT');
+</script>
+</head>
+<body>
+<div id="launch-banner" style="background:var(--blue-dark); color:var(--white); padding:10px 24px; text-align:center; font-family:var(--font-head); font-size:14px; font-weight:700; position:relative; z-index:200;"><span style="color:var(--yellow);">Units 1 through 9 are available now.</span>&nbsp;&nbsp;<span style="color:rgba(255,255,255,0.85); font-weight:400;">Foundations and Framework are complete.</span>&nbsp;&nbsp;<a href="ssw.html#tiers" style="color:var(--yellow); text-decoration:underline; font-size:13px;">See the tiers</a></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="Spark Literacy Innovations Group">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resources.html">Shop</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="account.html">My Account</a></li>
+      <li><a href="resources.html#optin" class="nav-cta">Free starter kit</a></li>
+    </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+</div>
+</nav>
+<div class="nav-mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="resources.html">Shop</a>
+  <a href="workshops.html">Workshops</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="blog.html">Blog</a>
+  <a href="account.html">My Account</a>
+  <a href="resources.html#optin" class="nav-cta">Free starter kit</a>
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('hamburger');
+  var menu = document.getElementById('mobileMenu');
+  if(!btn || !menu) return;
+  btn.addEventListener('click', function(){
+    btn.classList.toggle('open');
+    menu.classList.toggle('open');
+    document.body.style.overflow = menu.classList.contains('open') ? 'hidden' : '';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      btn.classList.remove('open');
+      menu.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+})();
+</script>
+
+<!-- SECTION: HERO -->
+<div class="page-hero" style="background:var(--blue); min-height:220px;">
+  <!-- Background photo: swap the file name for any photo already on the site, e.g. img-books-stack.jpg -->
+  <div class="page-hero-bg" style="background-image:url('img-books-stack.jpg');"></div>
+  <div class="page-hero-content">
+    <div class="hero-eyebrow">EDIT-SHORT-EYEBROW (a few words)</div>
+    <h1>EDIT-PRODUCT-NAME</h1>
+    <p>EDIT-ONE-LINE-PROMISE</p>
+  </div>
+</div>
+
+<!-- SECTION: THE STORY (delete this whole section if you don't need it) -->
+<section class="pp">
+  <div class="container pp-narrow">
+    <div class="accent-bar" style="margin-bottom:18px;"></div>
+    <h2>EDIT-STORY-HEADING</h2>
+    <p>EDIT-STORY-PARAGRAPH-1 (open with a scene or a question, like the Slippery Slope rule says)</p>
+    <p>EDIT-STORY-PARAGRAPH-2 (copy or delete <p> lines as needed)</p>
+  </div>
+</section>
+
+<!-- SECTION: WHAT'S INSIDE + BUY -->
+<section class="pp pp-pale" id="buy">
+  <div class="container">
+    <div class="pp-item">
+      <div class="pp-img"><img src="EDIT-IMAGE-NAME.jpg" alt="EDIT-IMAGE-DESCRIPTION" width="900" height="900" loading="lazy"></div>
+      <div>
+        <div class="pp-kicker">EDIT-CATEGORY (e.g. Card game · 1 to 4 players)</div>
+        <h2>What's inside</h2>
+        <p>EDIT-WHAT-IT-IS (2 or 3 sentences)</p>
+        <ul>
+          <li>EDIT-INCLUDED-ITEM</li>
+          <li>EDIT-INCLUDED-ITEM</li>
+          <li>EDIT-INCLUDED-ITEM (copy or delete <li> lines as needed)</li>
+        </ul>
+        <p class="pp-note">Builds: EDIT-SKILLS</p>
+        <p class="pp-note">Good to know: EDIT-TIME-PLAYERS-PRINTING-TIPS</p>
+        <div class="pp-buy"><span class="pp-price">$EDIT-PRICE<small>CAD</small></span><a href="https://payhip.com/buy?link=EDIT-PAYHIP-KEY" class="btn btn-coral">Buy $EDIT-PRICE</a></div>
+        <a href="https://payhip.com/b/EDIT-PAYHIP-KEY" class="add-cart-link" target="_blank" rel="noopener">Buying more? Add to cart</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: SSW BAND -->
+<section class="pp">
+  <div class="container">
+    <div class="pp-band">
+      <div>
+        <h3>Need more than practice?</h3>
+        <p>Structured Steps to Writing teaches each skill explicitly, one step at a time, in 15-minute scripted lessons.</p>
+      </div>
+      <a href="ssw.html" class="btn btn-coral">How SSW works →</a>
+    </div>
+    <p style="text-align:center; color:var(--text-light); font-size:.88rem; margin-top:28px;">Secure checkout through Payhip. Your files arrive by email right after checkout. <a href="resources.html#shop" style="color:var(--coral);">Back to the shop</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <img src="SLI-logo.svg" alt="Spark Literacy Innovations Group" style="height:72px; width:auto; margin:0 auto 16px; display:block; mix-blend-mode:lighten; filter:brightness(1.1);">
+  <div class="footer-tagline"><a href="mailto:hello@slinnovations.com" style="color:rgba(255,255,255,0.55); text-decoration:none;">hello@slinnovations.com</a></div>
+  <ul class="footer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Shop</a></li>
+    <li><a href="ssw.html">SSW</a></li>
+    <li><a href="workshops.html">Workshops</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <hr class="footer-divider">
+  <ul class="footer-links" style="margin-bottom:16px;">
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="terms.html">Terms &amp; Conditions</a></li>
+    <li><a href="refund.html">Refund Policy</a></li>
+    <li><a href="license.html">Licence Terms of Use</a></li>
+  </ul>
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/sparkliteracyinnovations" target="_blank" rel="noopener" aria-label="Follow Spark Literacy Innovations on Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/spark_literacy_innovations" target="_blank" rel="noopener" aria-label="Follow Spark Literacy Innovations on Instagram">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" style="fill:none;stroke:rgba(255,255,255,0.75);stroke-width:1.5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" style="fill:none;stroke:rgba(255,255,255,0.75);stroke-width:1.5"/><circle cx="17.5" cy="6.5" r="1.5" style="fill:rgba(255,255,255,0.75)"/></svg>
+    </a>
+    <a href="https://ca.pinterest.com/sparkliteracyinnovations/" target="_blank" rel="noopener" aria-label="Follow Spark Literacy Innovations on Pinterest">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .89-.57 2.23-.87 3.47-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.09.19.07.29-.08.32-.25 1.04-.28 1.18-.04.19-.14.23-.32.14-1.25-.58-2.03-2.42-2.03-3.89 0-3.15 2.29-6.05 6.61-6.05 3.47 0 6.16 2.47 6.16 5.77 0 3.45-2.17 6.22-5.19 6.22-1.01 0-1.97-.53-2.3-1.15l-.62 2.33c-.23.87-.84 1.96-1.25 2.62.94.29 1.94.45 2.97.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+    </a>
+  </div>
+  <div class="footer-copy" style="margin-bottom:6px;">Prices shown in Canadian dollars (CAD), plus applicable taxes.</div>
+  <div class="footer-copy">© 2026 Spark Literacy Innovations Group. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
